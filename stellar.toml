@@ -17,7 +17,7 @@ ORG_OFFICIAL_EMAIL=""
 
 [[CURRENCIES]]
 code="SKDL"
-issuer="GABUB72UI2YK5QWNGDWWHIAF55QJFOVF3RRJCWNR3ADL7A6WI5SBRKAU"
+issuer="GDQTDA3MSTPJYG5CJQ5SW6DNPFKXTFNF4JS5HXJMGT2JS5BOY5GMSKDL"
 display_decimals=7
 name="Stellar Digital Token"
 desc="SKDL project asset. Verify current on-chain status, supply, distribution and issuer details independently."
