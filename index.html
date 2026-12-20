@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b20">
+<meta name="description" content="SKDL — a community-led digital asset project on the Stellar network.">
+<title>SKDL | Stellar Digital Token</title>
+<link rel="icon" type="image/png" href="/assets/SKDL-LOGO.png">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="stars"></div>
+<header class="topbar">
+  <a class="brand" href="#home"><img src="/assets/SKDL-LOGO.png" alt="SKDL logo"><span><b>SKDL</b><small>STELLAR DIGITAL TOKEN</small></span></a>
+  <nav><a href="#about">About</a><a href="#ecosystem">Ecosystem</a><a href="#security">Security</a><a href="#airdrop">Airdrop</a><a href="#develop">Develop</a></nav>
+  <button id="connectTop" class="btn btn-outline">Connect wallet</button>
+</header>
+<main id="home">
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> BUILT FOR THE STELLAR ECOSYSTEM</div>
+    <h1>Explore the <em>SKDL</em><br>digital universe.</h1>
+    <p class="lead">A community-oriented token concept designed for transparent participation and a more connected Stellar experience.</p>
+    <div class="hero-actions"><a class="btn btn-gold" href="#ecosystem">Explore ecosystem <span>↗</span></a><button id="connectHero" class="btn btn-blue">Connect Stellar wallet</button></div>
+    <div class="issuer"><span class="shield">◆</span><div><small>ISSUER PUBLIC ADDRESS</small><code id="issuerShort">GABUB72U…5BRKAU</code></div><button id="copyIssuer" aria-label="Copy issuer address">Copy</button></div>
+  </div>
+  <div class="coin-stage"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="coin"><img src="/assets/SKDL-LOGO.png" alt="SKDL emblem"></div><div class="platform"></div><div class="stage-label">SKDL · STELLAR</div></div>
+  <aside class="airdrop-card" id="airdrop"><div class="card-kicker">✦ NEXT COMMUNITY UPDATE</div><h2>Next airdrop</h2><p>Countdown placeholder — publish a verified campaign date before enabling claims.</p><div class="timer"><div><b id="days">--</b><small>Days</small></div><div><b id="hours">--</b><small>Hours</small></div><div><b id="minutes">--</b><small>Minutes</small></div><div><b id="seconds">--</b><small>Seconds</small></div></div><span class="muted" id="timerNote">No campaign date configured</span></aside>
+</section>
+<section class="ticker" id="ecosystem"><div class="ticker-title">12 MARKET LEADERS · INFORMATIONAL DISPLAY</div><div class="assets">
+  <span>₿ <small>BTC</small></span><span>◆ <small>ETH</small></span><span>◎ <small>XLM</small></span><span>◉ <small>SOL</small></span><span>✕ <small>XRP</small></span><span>◈ <small>BNB</small></span><span>Ł <small>LTC</small></span><span>Ð <small>DOGE</small></span><span>◌ <small>ADA</small></span><span>△ <small>AVAX</small></span><span>◉ <small>DOT</small></span><span>₮ <small>USDT</small></span>
+</div><p class="fineprint">These assets are shown for market context only. This website does not currently execute swaps or promise cross-chain conversion.</p></section>
+<section class="section-grid" id="about">
+  <article class="panel about"><span class="icon">✧</span><h2>About SKDL</h2><p>SKDL is presented as a Stellar-based digital asset initiative. Project claims, token economics, supply, utility, and launch status should be published only after they are verified on-chain and documented.</p><a href="#develop" class="text-link">Technical resources ↗</a></article>
+  <article class="panel" id="security"><span class="icon">⬡</span><h2>Seven security layers</h2><ol class="security-list"><li>TLS/HTTPS and secure headers</li><li>Wallet public-key only; no secret keys</li><li>Input validation and output encoding</li><li>Rate limiting and abuse controls</li><li>Admin authentication and least privilege</li><li>Encrypted secrets and protected storage</li><li>Audit logs, backups and incident response</li></ol></article>
+  <article class="panel" id="develop"><span class="icon">⌘</span><h2>Developer resources</h2><p>Find the Stellar asset metadata, Cloudflare Worker starter, database schema, deployment guide, and reporting configuration.</p><a class="text-link" href="/stellar.toml">Open stellar.toml ↗</a><br><a class="text-link" href="/docs/DEPLOYMENT.md">Deployment guide ↗</a></article>
+</section>
+<section class="wallet-section panel"><div><div class="card-kicker">STELLAR WALLET</div><h2>Connect with control.</h2><p>Connect through a compatible browser wallet such as Freighter. The site requests access to your public address only; it never asks for a seed phrase or private key.</p></div><div class="wallet-status"><div id="walletState" class="wallet-state">Wallet not connected</div><button id="connectMain" class="btn btn-blue">Connect Freighter</button><button id="disconnect" class="btn btn-outline" hidden>Disconnect</button><p class="fineprint" id="walletAddress"></p></div></section>
+<section class="panel register" id="join"><div><div class="card-kicker">OPTIONAL COMMUNITY REGISTRY</div><h2>Register a public wallet address</h2><p>Only submit a public Stellar address if you choose to join the community list. This is not an airdrop claim and does not guarantee rewards.</p></div><form id="registerForm"><input id="regWallet" required maxlength="56" pattern="G[A-Z2-7]{55}" placeholder="G… public Stellar address" autocomplete="off"><label class="consent"><input type="checkbox" required> I consent to storing this public address for SKDL community updates. I understand I can request deletion.</label><button class="btn btn-gold" type="submit">Register address</button><p id="registerMessage" class="fineprint" role="status"></p></form></section>
+</main>
+<footer><span>© <span id="year"></span> SKDL Project</span><span>Built for Stellar · Deployed with Cloudflare Pages</span><a href="/stellar.toml">stellar.toml</a></footer>
+<script src="/app.js" defer></script>
+</body></html>

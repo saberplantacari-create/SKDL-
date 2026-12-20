@@ -1,0 +1,32 @@
+# Stellar TOML for SKDL — verify issuer configuration before publishing.
+# Host this file at https://mskdl.pages.dev/.well-known/stellar.toml
+# The issuer address below was supplied by the project owner; this file does not
+# prove that the account exists, is controlled by the project, or has issued SKDL.
+
+NETWORK_PASSPHRASE="Public Global Stellar Network ; September 2015"
+HORIZON_URL="https://horizon.stellar.org"
+ACCOUNTS=["GABUB72UI2YK5QWNGDWWHIAF55QJFOVF3RRJCWNR3ADL7A6WI5SBRKAU"]
+VERSION="2.0.0"
+
+[DOCUMENTATION]
+ORG_NAME="SKDL Project"
+ORG_URL="https://mskdl.pages.dev"
+ORG_LOGO="https://mskdl.pages.dev/assets/SKDL-LOGO.png"
+ORG_DESCRIPTION="SKDL community project on the Stellar network."
+ORG_OFFICIAL_EMAIL=""
+
+[[CURRENCIES]]
+code="SKDL"
+issuer="GABUB72UI2YK5QWNGDWWHIAF55QJFOVF3RRJCWNR3ADL7A6WI5SBRKAU"
+display_decimals=7
+name="Stellar Digital Token"
+desc="SKDL project asset. Verify current on-chain status, supply, distribution and issuer details independently."
+image="https://mskdl.pages.dev/assets/SKDL-LOGO.png"
+status="test"
+
+# IMPORTANT:
+# - Change status="test" to status="live" only after the asset is actually issued and verified on Stellar.
+# - Add TOML_PATH=.well-known/stellar.toml to Cloudflare Pages routing / copy this file
+#   into .well-known/stellar.toml before publishing.
+# - Remove placeholder server endpoints if those services are not implemented.
+# - Add a verified support email and legal disclosures before production.
