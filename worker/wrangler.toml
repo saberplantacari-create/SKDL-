@@ -1,0 +1,16 @@
+name = "skdl-registry"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+REPORT_FROM = "SKDL Reports <reports@example.com>"
+REPORT_TO = "admin@example.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "skdl-registry"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[triggers]
+crons = ["0 9 * * 1"]
