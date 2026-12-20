@@ -3,7 +3,7 @@
 This package is a **deployable website and integration starter**, not proof of token issuance, an audit, or an operational exchange.
 
 ## Supplied issuer address
-`GABUB72UI2YK5QWNGDWWHIAF55QJFOVF3RRJCWNR3ADL7A6WI5SBRKAU`
+`GDQTDA3MSTPJYG5CJQ5SW6DNPFKXTFNF4JS5HXJMGT2JS5BOY5GMSKDL`
 
 ## Important before going live
 1. Confirm this is the correct Stellar account and that the project controls its signing keys offline.
@@ -28,3 +28,9 @@ This package is a **deployable website and integration starter**, not proof of t
 - Twelve market assets are informational labels, not live price feeds or exchange routes.
 - No airdrop claim or swap contract is included. Configure a verified schedule and audited transaction flow before claims.
 - The weekly report contains only voluntarily submitted public addresses with recorded consent. Configure an administrator recipient and email provider secret before scheduled delivery.
+
+
+## Current issuer address
+`GDQTDA3MSTPJYG5CJQ5SW6DNPFKXTFNF4JS5HXJMGT2JS5BOY5GMSKDL`
+
+The central rotating SKDL coin links to the public Stellar Expert account page for this address. This is a public explorer link, not a wallet signing action.

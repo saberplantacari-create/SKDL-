@@ -1,4 +1,4 @@
-const ISSUER="GABUB72UI2YK5QWNGDWWHIAF55QJFOVF3RRJCWNR3ADL7A6WI5SBRKAU";
+const ISSUER="GDQTDA3MSTPJYG5CJQ5SW6DNPFKXTFNF4JS5HXJMGT2JS5BOY5GMSKDL";
 const $=id=>document.getElementById(id);
 $("year").textContent=new Date().getFullYear();
 $("issuerShort").textContent=ISSUER.slice(0,9)+"…"+ISSUER.slice(-6);
